@@ -1,0 +1,11 @@
+[
+{
+  "directory": "/home/mrdeun/Workspace/advent_of_code/2026",
+  "arguments": ["/usr/bin/g++", "-c", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-O3", "-std=c++23", "-DNDEBUG", "-o", "build/.objs/day01/linux/x86_64/release/day01/main.cpp.o", "day01/main.cpp"],
+  "file": "day01/main.cpp"
+},
+{
+  "directory": "/home/mrdeun/Workspace/advent_of_code/2026",
+  "arguments": ["/usr/bin/g++", "-c", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-O3", "-std=c++23", "-DNDEBUG", "-o", "build/.objs/day02/linux/x86_64/release/day02/main.cpp.o", "day02/main.cpp"],
+  "file": "day02/main.cpp"
+}]

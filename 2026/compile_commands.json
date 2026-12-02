@@ -1,0 +1,6 @@
+[
+{
+  "directory": "/home/mrdeun/Workspace/advent_of_code/2026",
+  "arguments": ["/usr/bin/g++", "-c", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-O3", "-std=c++23", "-DNDEBUG", "-o", "build/.objs/day01/linux/x86_64/release/day01/main.cpp.o", "day01/main.cpp"],
+  "file": "day01/main.cpp"
+}]
